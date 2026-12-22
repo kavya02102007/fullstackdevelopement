@@ -1,7 +1,0 @@
-I’m happy to share that I’ve joined EdBytes for a project-based internship in Full Stack Development! 🚀
-
-I’m looking forward to learning by building. I plan to practise creating a complete web application, from a responsive front end to the back end and database that power it. It’s a good chance to understand how all the parts work together and to strengthen my problem-solving skills.
-
-Excited to keep learning and to share my progress along the way.
-
-#EdBytes #FullStackDevelopment #WebDevelopment #Internship #LearningByDoing
